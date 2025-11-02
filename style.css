@@ -1,0 +1,51 @@
+body{
+  background-color:white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  height: 640px;
+  width: 999px;
+  background-color:white;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 28px;
+
+
+}
+.quadrado{
+  width: 330px;
+  height: 75px;
+  background-color: rgb(12, 12, 70);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.quadrado{
+  a{
+    text-decoration: none;
+    color:white;
+  }
+  a:hover{
+    text-decoration: underline;
+  }
+}
+footer{
+  background-color: white;
+}
+img{
+  display: block;
+  margin-top: 40px;
+  width: 300px;
+
+}
